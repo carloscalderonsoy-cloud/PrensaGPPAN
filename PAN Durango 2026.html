@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La prosperidad de la familia duranguense — PAN Durango 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- ════════ NAV ════════ -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#hero" class="brand" aria-label="PAN Durango — inicio">
+      <svg class="seal" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" stroke="#D4B566" stroke-width="1.5"/>
+        <circle cx="24" cy="24" r="18" stroke="#D4B566" stroke-width="0.75" opacity="0.6"/>
+        <path d="M24 33V20" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="24" cy="16" r="6" stroke="#D4B566" stroke-width="1.6"/>
+        <circle cx="17" cy="20" r="4" stroke="#D4B566" stroke-width="1.4"/>
+        <circle cx="31" cy="20" r="4" stroke="#D4B566" stroke-width="1.4"/>
+        <path d="M20 33h8M22 36h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">PAN Durango</span>
+        <span class="brand-sub">Grupo Parlamentario</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#concepto">Concepto</a>
+      <a href="#evento">Evento</a>
+      <a href="#kit">Kit</a>
+      <a href="#mensajes">Mensajes</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="https://instagram.com/gppandgo" target="_blank" rel="noopener" class="nav-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        @gppandgo
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════ HERO ════════ -->
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="hero-tag">Cierre Legislativo • Durango • 2026</span>
+      <h1>La prosperidad de la <span class="gold">familia duranguense</span></h1>
+      <div class="hero-rule"></div>
+      <p class="hero-tagline">Cinco años construyendo el bienestar de cada hogar en Durango. Esta es la rendición de cuentas del Grupo Parlamentario PAN.</p>
+      <div class="hero-actions">
+        <a href="#evento" class="btn btn-gold">
+          Conoce el evento
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="https://instagram.com/gppandgo" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Seguir @gppandgo
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-emblem">
+      <svg class="emblem-svg" viewBox="0 0 320 360" fill="none" aria-label="Emblema: árbol de la familia duranguense">
+        <!-- sello exterior -->
+        <circle cx="160" cy="170" r="150" stroke="#D4B566" stroke-width="1.5" opacity="0.55"/>
+        <circle cx="160" cy="170" r="138" stroke="#D4B566" stroke-width="0.75" opacity="0.35"/>
+        <!-- raíces -->
+        <path d="M160 300V215" stroke="#D4B566" stroke-width="3" stroke-linecap="round"/>
+        <path d="M160 300c-26 0-44-10-56-26M160 300c26 0 44-10 56-26M160 300c-12 0-22-8-28-20M160 300c12 0 22-8 28-20" stroke="#D4B566" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        <!-- copa: capas de hojas -->
+        <circle class="leaf" cx="160" cy="120" r="48" fill="#1a5296" opacity="0.95"/>
+        <circle class="leaf" cx="112" cy="150" r="38" fill="#D4B566" opacity="0.9"/>
+        <circle class="leaf" cx="208" cy="150" r="38" fill="#D4B566" opacity="0.9"/>
+        <circle class="leaf" cx="160" cy="78" r="34" fill="#D4B566" opacity="0.92"/>
+        <circle class="leaf" cx="128" cy="100" r="30" fill="#1a5296" opacity="0.85"/>
+        <circle class="leaf" cx="192" cy="100" r="30" fill="#1a5296" opacity="0.85"/>
+        <circle class="leaf" cx="160" cy="135" r="40" fill="#fff" opacity="0.10"/>
+        <!-- familia en el centro -->
+        <g stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.95">
+          <circle cx="160" cy="112" r="9" fill="#fff" stroke="none"/>
+          <path d="M146 150c0-9 6-16 14-16s14 7 14 16" stroke="#fff"/>
+          <circle cx="138" cy="124" r="6.5" fill="#fff" stroke="none"/>
+          <circle cx="182" cy="124" r="6.5" fill="#fff" stroke="none"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span>Explorar</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<!-- ════════ OBJETIVO ════════ -->
+<section class="section s-light" id="objetivo">
+  <div class="wrap wrap-text">
+    <span class="eyebrow reveal">Proyecto</span>
+    <h2 class="title reveal">Objetivo Principal</h2>
+    <p class="statement reveal d1" style="margin-top:30px;">Fortalecer la <strong>marca PAN Durango</strong> más allá de los diputados individuales, usando la página oficial <span class="mark">@gppandgo</span> como eje central de comunicación y rendición de cuentas ante la ciudadanía duranguense.</p>
+  </div>
+</section>
+
+<!-- ════════ CONCEPTO — ÁRBOL INTERACTIVO ════════ -->
+<section class="section s-white" id="concepto">
+  <div class="wrap">
+    <div class="center" style="max-width:680px;margin:0 auto;">
+      <span class="eyebrow center reveal">Concepto Central</span>
+      <h2 class="title reveal">La Familia Duranguense en el Centro</h2>
+      <p class="lead reveal d1">El árbol nace de la familia — su bienestar es la raíz de todo. Desde ahí, el trabajo legislativo construyó cinco ramas que hoy dan fruto concreto para cada hogar. <strong style="color:var(--azul);font-weight:600;">Toca cada rama</strong> para ver el detalle.</p>
+    </div>
+
+    <div class="tree reveal d2">
+      <div class="tree-root">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 20c0-2.5 1.6-4.6 4-5.4"/></svg>
+        </div>
+        <div class="r-label">La Raíz</div>
+        <div class="r-name">La Familia Duranguense</div>
+        <p class="r-desc">El centro y la razón de ser de cada iniciativa legislativa.</p>
+      </div>
+      <div class="tree-stem" aria-hidden="true"></div>
+
+      <div class="branches">
+        <!-- Salud -->
+        <div class="branch open" aria-expanded="true">
+          <span class="b-plus" aria-hidden="true">+</span>
+          <div class="b-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3l2-5 4 10 2-5h7"/></svg>
+          </div>
+          <div class="b-name">Salud</div>
+          <div class="b-detail"><div><p>Familias con acceso a servicios de salud dignos.</p></div></div>
+        </div>
+        <!-- Educación -->
+        <div class="branch" aria-expanded="false">
+          <span class="b-plus" aria-hidden="true">+</span>
+          <div class="b-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg>
+          </div>
+          <div class="b-name">Educación</div>
+          <div class="b-detail"><div><p>Más y mejores oportunidades para los hijos de Durango.</p></div></div>
+        </div>
+        <!-- Seguridad -->
+        <div class="branch" aria-expanded="false">
+          <span class="b-plus" aria-hidden="true">+</span>
+          <div class="b-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v5c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div class="b-name">Seguridad</div>
+          <div class="b-detail"><div><p>Comunidades más seguras para crecer en paz.</p></div></div>
+        </div>
+        <!-- Patrimonio -->
+        <div class="branch" aria-expanded="false">
+          <span class="b-plus" aria-hidden="true">+</span>
+          <div class="b-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9"/><path d="M10 20v-5h4v5"/></svg>
+          </div>
+          <div class="b-name">Patrimonio</div>
+          <div class="b-detail"><div><p>Protección del patrimonio y el futuro de cada familia.</p></div></div>
+        </div>
+        <!-- Desarrollo -->
+        <div class="branch" aria-expanded="false">
+          <span class="b-plus" aria-hidden="true">+</span>
+          <div class="b-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 9 11l4 4 8-8"/><path d="M17 7h4v4"/></svg>
+          </div>
+          <div class="b-name">Desarrollo Económico</div>
+          <div class="b-detail"><div><p>Empleos, inversión y prosperidad para Durango.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="concept-quote reveal">
+      <p>"Cuando la familia prospera, Durango prospera. Eso es lo que construimos."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ EVENTO ════════ -->
+<section class="section s-blue" id="evento">
+  <div class="wrap">
+    <div style="max-width:680px;">
+      <span class="eyebrow gold-light reveal">Evento Principal</span>
+      <h2 class="title reveal">Rueda de Prensa + Rendición de Cuentas</h2>
+    </div>
+
+    <div class="event-grid">
+      <div class="card-dark reveal d1">
+        <span class="live-badge"><span class="live-dot"></span>En Vivo</span>
+        <h3>"Escuchamos, después legislamos"</h3>
+        <p class="ctext">Transmisión interactiva en historias cortas desde <strong>@gppandgo</strong>, con dos personas asignadas a redes sociales para cobertura en tiempo real.</p>
+      </div>
+
+      <div class="card-dark reveal d2">
+        <div class="mini-label">Plataformas de Difusión</div>
+        <div class="platforms">
+          <div class="platform">
+            <span class="p-ico" style="background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span><span class="pname">Instagram</span><span class="ptype">Stories + Reels</span></span>
+          </div>
+          <div class="platform">
+            <span class="p-ico" style="background:#111;">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.8 3.9 4 4.2v3c-1.5 0-2.9-.4-4-1.2v6.2c0 3.6-2.9 5.8-6 5.8-3 0-5.5-2.2-5.5-5.4 0-3.4 2.9-5.6 6.2-5.2v3.1c-.4-.1-.8-.2-1.2-.2-1.4 0-2.5 1-2.5 2.4s1.1 2.4 2.5 2.4 2.5-1 2.5-2.6V3h3.5Z"/></svg>
+            </span>
+            <span><span class="pname">TikTok</span><span class="ptype">Historias cortas</span></span>
+          </div>
+          <div class="platform">
+            <span class="p-ico" style="background:#FF0000;">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-2-.2-3.4-.4-4.2-.3-1-1-1.7-2-2C18.4 5.5 12 5.5 12 5.5s-6.4 0-7.6.3c-1 .3-1.7 1-2 2C2.2 8.6 2 10 2 12s.2 3.4.4 4.2c.3 1 1 1.7 2 2 1.2.3 7.6.3 7.6.3s6.4 0 7.6-.3c1-.3 1.7-1 2-2 .2-.8.4-2.2.4-4.2ZM10 15V9l5 3-5 3Z"/></svg>
+            </span>
+            <span><span class="pname">YouTube</span><span class="ptype">Live + VOD</span></span>
+          </div>
+          <div class="platform">
+            <span class="p-ico" style="background:#1877F2;">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg>
+            </span>
+            <span><span class="pname">Facebook</span><span class="ptype">Transmisión</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-dark reveal d2" style="grid-column:1 / -1;">
+        <div class="mini-label">Estrategia de Difusión</div>
+        <div class="strategy-list">
+          <div class="strategy-item">
+            <span class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+            <p>Todo el contenido publicado desde <strong>@gppandgo</strong> como cuenta principal.</p>
+          </div>
+          <div class="strategy-item">
+            <span class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></span>
+            <p>Apoyo cruzado con <strong>@cdepandurango</strong> y los cinco diputados.</p>
+          </div>
+          <div class="strategy-item">
+            <span class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h14a2 2 0 0 0 2-2V4a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v16a2 2 0 0 1-2-2V9"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span>
+            <p>Boletín de prensa e invitaciones dirigidas al evento en <strong>@gppandgo</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ ESPACIOS ════════ -->
+<section class="section s-light" id="espacios">
+  <div class="wrap">
+    <div style="max-width:680px;">
+      <span class="eyebrow reveal">Logística</span>
+      <h2 class="title reveal">Espacios Sugeridos</h2>
+      <p class="lead reveal d1">Dos opciones para el evento, priorizando comodidad y profesionalismo para prensa y asistentes.</p>
+    </div>
+
+    <div class="venues">
+      <div class="venue featured reveal d1">
+        <span class="venue-badge gold">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.3 6.8.7-5.1 4.6 1.4 6.7L12 17.8 6 20.3l1.4-6.7L2.3 9l6.8-.7L12 2Z"/></svg>
+          Recomendado
+        </span>
+        <h3>Hotel Posada del Rey</h3>
+        <p>Mayor comodidad y profesionalismo para prensa y asistentes. Alternativa: <strong>Salón en Centro de Convenciones</strong> de Durango.</p>
+      </div>
+
+      <div class="venue reveal d2">
+        <span class="venue-badge gray">Alternativa moderna</span>
+        <h3>Espacio Durango 275</h3>
+        <p>Opción moderna y céntrica. También considera cualquier salón neutral en ubicación estratégica del centro de la ciudad.</p>
+      </div>
+    </div>
+
+    <div class="music-badge reveal d2">
+      <span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+      <div>
+        <strong>Ambiente musical</strong>
+        <span>Música instrumental o temas mexicanos positivos (grabada) para crear una atmósfera acogedora y profesional durante la recepción.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ KIT DEL SOBRE AZUL ════════ -->
+<section class="section s-dark" id="kit">
+  <div class="wrap">
+    <div style="max-width:680px;">
+      <span class="eyebrow gold-light reveal">Experiencia VIP</span>
+      <h2 class="title reveal">Kit del Sobre Azul</h2>
+      <p class="lead reveal d1">Un detalle de bienvenida institucional y memorable para prensa y líderes. El primer contacto físico con la identidad del PAN Durango.</p>
+    </div>
+
+    <div class="kit-grid">
+      <div class="kit-photo reveal d1">
+        <img src="assets/sobre-1.jpg" alt="Sobre azul con sello dorado del kit de bienvenida">
+        <svg class="seal-float" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#D4B566"/>
+          <circle cx="24" cy="24" r="18" stroke="#8B6914" stroke-width="0.75" opacity="0.6"/>
+          <path d="M24 32V21" stroke="#8B6914" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="24" cy="17" r="5" stroke="#8B6914" stroke-width="1.6"/>
+          <circle cx="18" cy="20" r="3.4" stroke="#8B6914" stroke-width="1.4"/>
+          <circle cx="30" cy="20" r="3.4" stroke="#8B6914" stroke-width="1.4"/>
+        </svg>
+      </div>
+
+      <ul class="kit-list reveal d2">
+        <li>
+          <span class="k-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m2 7 10 7 10-7"/></svg></span>
+          <div><h4>Sobre azul con sello dorado</h4><p>Pieza central del kit, sellada con el emblema institucional.</p></div>
+        </li>
+        <li>
+          <span class="k-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h5"/></svg></span>
+          <div><h4>Invitación impresa</h4><p>Diseño editorial con la información clave de la rueda de prensa.</p></div>
+        </li>
+        <li>
+          <span class="k-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h14a2 2 0 0 0 2-2V4a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v16a2 2 0 0 1-2-2V9"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span>
+          <div><h4>Resumen de logros 2026</h4><p>Tarjeta con los resultados del cierre legislativo, lista para citar.</p></div>
+        </li>
+        <li>
+          <span class="k-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M2 12h20M12 8a3 3 0 1 0-3-3c0 2 1 3 3 3Zm0 0a3 3 0 1 1 3-3c0 2-1 3-3 3Z"/></svg></span>
+          <div><h4>Obsequio institucional</h4><p>Un recuerdo de escritorio que mantiene presente al PAN Durango.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FIGURA ESCULTÓRICA ════════ -->
+<section class="section s-gray" id="figura">
+  <div class="wrap">
+    <div style="max-width:680px;">
+      <span class="eyebrow reveal">Obsequio Premium</span>
+      <h2 class="title reveal">Figura Escultórica 3D</h2>
+      <p class="lead reveal d1">Para prensa y líderes de opinión. Un objeto de escritorio memorable que los periodistas dejan a la vista — la presencia del PAN Durango, siempre.</p>
+    </div>
+
+    <div class="figure-card reveal d1">
+      <div class="figure-visual" aria-hidden="true">
+        <div class="figure-tree">
+          <svg viewBox="0 0 120 150" fill="none">
+            <path d="M60 130V80" stroke="#D4B566" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="60" cy="55" r="30" fill="#1a5296"/>
+            <circle cx="36" cy="68" r="22" fill="#D4B566"/>
+            <circle cx="84" cy="68" r="22" fill="#D4B566"/>
+            <circle cx="60" cy="38" r="20" fill="#D4B566"/>
+            <circle cx="48" cy="55" r="16" fill="#1a5296" opacity="0.8"/>
+          </svg>
+        </div>
+        <div class="figure-pedestal"></div>
+      </div>
+      <div>
+        <h3>"El árbol de la prosperidad"</h3>
+        <p>Escultura del concepto central convertida en objeto físico: la familia como raíz y las cinco ramas del trabajo legislativo.</p>
+        <div class="ftags">
+          <span class="ftag">Impresión 3D</span>
+          <span class="ftag">Base dorada</span>
+          <span class="ftag">Edición limitada</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ MENSAJES CLAVE ════════ -->
+<section class="section s-white" id="mensajes">
+  <div class="wrap">
+    <div style="max-width:680px;">
+      <span class="eyebrow reveal">Mensajes Clave</span>
+      <h2 class="title reveal">Lo que Durango va a escuchar</h2>
+      <p class="lead reveal d1">Dos frases que anclan toda la estrategia de comunicación del cierre legislativo.</p>
+    </div>
+
+    <div class="messages">
+      <div class="msg blue reveal d1">
+        <span class="quote-mark" aria-hidden="true">"</span>
+        <p class="m-text">"La prosperidad de la familia duranguense."</p>
+        <p class="m-sub">Mensaje central del cierre legislativo</p>
+      </div>
+      <div class="msg gold reveal d2">
+        <span class="quote-mark" aria-hidden="true">"</span>
+        <p class="m-text">"Síguenos en @gppandgo"</p>
+        <p class="m-sub">#PANDurangoSiempre</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ BENEFICIOS ════════ -->
+<section class="section s-light" id="beneficios">
+  <div class="wrap">
+    <div style="max-width:680px;">
+      <span class="eyebrow reveal">Resultados Esperados</span>
+      <h2 class="title reveal">Beneficios del Proyecto</h2>
+    </div>
+
+    <div class="benefits">
+      <div class="benefit reveal d1">
+        <span class="b-num">01</span>
+        <p><strong>Consolidar @gppandgo</strong> como referencia permanente del PAN en Durango, más allá de los ciclos legislativos.</p>
+      </div>
+      <div class="benefit reveal d2">
+        <span class="b-num">02</span>
+        <p><strong>Mayor cercanía ciudadana</strong> a través de la rendición de cuentas interactiva y la transmisión en vivo.</p>
+      </div>
+      <div class="benefit reveal d1">
+        <span class="b-num">03</span>
+        <p><strong>Visibilidad en medios</strong> con boletín de prensa, cobertura multiplataforma y contenido redistribuible.</p>
+      </div>
+      <div class="benefit reveal d2">
+        <span class="b-num">04</span>
+        <p><strong>Crecimiento orgánico</strong> sostenido en seguidores e interacciones en todas las plataformas del Grupo Parlamentario.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ CTA FINAL ════════ -->
+<section class="cta s-blue" id="cta">
+  <div class="wrap">
+    <div class="flourish reveal" style="margin-bottom:30px;">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 1.6 6.8L20 10l-5.4 2.2L12 19l-2.6-6.8L4 10l6.4-1.2L12 2Z"/></svg>
+    </div>
+    <div class="cta-handle reveal d1">@gppandgo</div>
+    <div class="cta-hashtag reveal d1">#PANDurangoSiempre</div>
+    <p class="cta-tagline reveal d2">"La prosperidad de la familia duranguense."</p>
+    <div class="cta-actions reveal d3">
+      <a href="https://instagram.com/gppandgo" target="_blank" rel="noopener" class="btn btn-gold">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        Seguir en Instagram
+      </a>
+      <a href="#hero" class="btn btn-ghost">
+        Volver al inicio
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="logo-footer reveal d3">
+      <svg class="seal" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" stroke="#D4B566" stroke-width="1.5"/>
+        <circle cx="24" cy="24" r="18" stroke="#D4B566" stroke-width="0.75" opacity="0.6"/>
+        <path d="M24 33V20" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="24" cy="16" r="6" stroke="#D4B566" stroke-width="1.6"/>
+        <circle cx="17" cy="20" r="4" stroke="#D4B566" stroke-width="1.4"/>
+        <circle cx="31" cy="20" r="4" stroke="#D4B566" stroke-width="1.4"/>
+        <path d="M20 33h8M22 36h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="lf-name">PAN Durango</div>
+        <div class="lf-sub">Grupo Parlamentario · 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
