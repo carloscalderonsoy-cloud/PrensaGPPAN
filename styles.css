@@ -691,7 +691,17 @@ a { color: inherit; text-decoration: none; }
 .cta-handle { font-family: var(--serif); font-size: clamp(36px, 6vw, 64px); font-weight: 700; color: var(--dorado-claro); }
 .cta-hashtag { font-family: var(--cond); font-size: clamp(16px,2.4vw,20px); letter-spacing: 0.24em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-top: 8px; }
 .cta-tagline { font-family: var(--serif); font-style: italic; font-size: clamp(19px,2.8vw,26px); color: #fff; margin: 30px auto 0; max-width: 24ch; text-wrap: balance; }
-.cta-actions { margin-top: 38px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.cta-actions { margin-top: 38px; display: flex; flex-direction: column; gap: 16px; align-items: center; }
+.social-links { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.social-btn {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 12px 22px; border-radius: 999px; color: #fff;
+  font-family: var(--cond); font-size: 16px; font-weight: 600; letter-spacing: 0.04em;
+  transition: transform .25s var(--ease), box-shadow .25s, filter .25s;
+  touch-action: manipulation;
+}
+.social-btn:hover { transform: translateY(-2px); filter: brightness(1.15); box-shadow: 0 10px 24px rgba(0,0,0,0.35); }
+.social-btn i { font-size: 17px; }
 .logo-footer { margin-top: 56px; display: flex; align-items: center; justify-content: center; gap: 14px; padding-top: 36px; border-top: 1px solid rgba(255,255,255,0.12); }
 
 .footer-crest {
